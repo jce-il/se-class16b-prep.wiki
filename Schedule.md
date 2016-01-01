@@ -1,0 +1,60 @@
+## Proposal
+
+| Week | Project | Personal | Tirgul / Lab | Lecture |
+|------|---------|----------|--------------|---------|
+| 1    | 1:Product Idea/Presentation
+|      |         | 0: Course Registration | Development Environment | Introduction
+|      |         | 1: Web App. Skeleton   | Git & Wiki Basics       | Logistics
+|      |         |                        |                         | Project Demo | 
+| 2    | 2:Initiation/Team
+|      |         | 2: Basic Angular       |  Angular 1              | Teams
+|      |         |                        |                         | SW Processes
+|      |         |                        |                         | (Social Engineering | Idea Presentations) | 
+| 3    | 3:Requirements
+|      |         |                        | Angular 2               | Requirements
+|      |         |                        |                         | SRS, Wire framing?
+|      |         |                        |                         | Reviews| 
+| 4    | 4:Design
+|      |         | 3: Node                | Node + Express          | Design
+|      |         |                        |                         | SDS
+|      |         |                        |                         | Reviews| 
+| 5    | 5:ZFR
+|      |         |                        | MongoDB + Moongoose     | Project Management
+|      |         |                        |                         | Reviews
+|      |         |                        |                         | | 
+| 6    | 6: Iteration 1
+|      |         | 4: Git2                | Advanced MEAN           | Configuration Management
+|      |         |                        |                         | Reviews
+|      |         |                        |                         | | 
+| 7    | 
+|      |         | 5: TDD                 | Reviews                 | Testing 1
+|      |         |                        |                         | Reviews
+|      |         |                        |                         | | 
+| 8    | 7: Iteration 2
+|      |         |                        | Reviews                 | Testing 2
+|      |         |                        |                         | Reviews
+|      |         |                        |                         | | 
+| 9    | 
+|      |         |                        | Reviews                 | Testing 3
+|      |         |                        |                         | Reviews
+|      |         |                        |                         | | 
+| 10   | 8: Iteration 3
+|      |         | 6: Legacy              | Reviews                 | Legacy Code
+|      |         |                        |                         | Reviews
+|      |         |                        |                         | | 
+|11    | 
+|      |         |                        | Reviews                 | OO Design 1
+|      |         |                        |                         | Reviews
+|      |         |                        |                         | | 
+|12    | 9: Iteration 4
+|      |         |                        | Reviews                 | OO Design 2
+|      |         |                        |                         | Reviews
+|      |         |                        |                         | | 
+|13    | 
+|      |         |                        | Reviews                 | UX, Advanced Tools
+|      |         |                        |                         | Reviews
+|      |         |                        |                         | | 
+|14    | 10: Release / Demo
+|      |         |                        | Reviews                 | Summary
+|      |         |                        |                         | Final Presentations
+|      |         |                        |                         | | 
