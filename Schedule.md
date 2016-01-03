@@ -1,15 +1,15 @@
 ## Proposal
 
-| Week | Project | Personal | Tirgul / Lab | Lecture |
-|------|---------|----------|--------------|---------|
+| Week | Project Goal | Personal | Tirgul / Lab | Lecture |
+|------|--------------|----------|--------------|---------|
 | 1    | 1:Product Idea/Presentation
 |      |         | 0: Course Registration | Development Environment | Introduction
-|      |         | 1: Web App. Skeleton   | Git & Wiki Basics       | Logistics
-|      |         |                        |                         | Project Demo | 
+|      |         | 1: Web App. Skeleton   | WebApp. Boilerplate - mean.js  | Logistics
+|      |         |                        | Git & Wiki Basics       | Project Demo | 
 | 2    | 2:Initiation/Team
 |      |         | 2: Basic Angular       |  Angular 1              | Teams
 |      |         |                        |                         | SW Processes
-|      |         |                        |                         | (Social Engineering | Idea Presentations) | 
+|      |         |                        |                         | (Social Engineering \| Idea Presentations) | 
 | 3    | 3:Requirements
 |      |         |                        | Angular 2               | Requirements
 |      |         |                        |                         | SRS, Wire framing?
