@@ -32,8 +32,8 @@
 |      |         |                        |                         | | 
 | 8    | MS7: Iteration 2
 |      |         |                        | Reviews                 | Testing 2
-|      |         |                        |                         | Reviews
-|      |         |                        |                         | | 
+|      |         |                        |                         | (Design Thinking)
+|      |         |                        |                         | Reviews 
 | 9    | 
 |      |         |                        | Reviews                 | Testing 3
 |      |         |                        |                         | Reviews
