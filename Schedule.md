@@ -10,7 +10,7 @@
 |      |         | 2: Basic Angular       |  Angular 1              | Teams
 |      |         |                        |                         | SW Processes
 |      |         |                        |                         | (Social Engineering \| Idea Presentations) | 
-| 3    | MS33:Requirements
+| 3    | MS3:Requirements
 |      |         |                        | Angular 2               | Requirements
 |      |         |                        |                         | SRS, Wire framing?
 |      |         |                        |                         | Reviews| 
@@ -19,7 +19,7 @@
 |      |         |                        |                         | SDS
 |      |         |                        |                         | Reviews| 
 | 5    | MS5:ZFR
-|      |         |                        | MongoDB + Moongoose     | Project Management
+|      |         |                        | MongoDB + Mongoose     | Project Management
 |      |         |                        |                         | Reviews
 |      |         |                        |                         | | 
 | 6    | MS6: Iteration 1
