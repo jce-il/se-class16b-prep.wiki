@@ -7,11 +7,11 @@
 |      |         | 1: Web App. Skeleton   | WebApp. Boilerplate - mean.js  | Logistics
 |      |         |                        |        | Project Demo | 
 | 2    | MS2:Initiation/Team
-|      |         | 2: Basic Angular       |  Angular 1              | Teams
+|      |         | 2: Basic Angular       | Basic Angular          | Teams
 |      |         |                        |                         | SW Processes
 |      |         |                        |                         | (Social Engineering \| Idea Presentations) | 
 | 3    | MS3:Requirements
-|      |         |                        | Angular 2               | Requirements
+|      |         |                        | Angular Modules         | Requirements
 |      |         |                        |                         | SRS, Wire framing?
 |      |         |                        |                         | Reviews| 
 | 4    | MS4:Design
