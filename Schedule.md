@@ -3,9 +3,9 @@
 | Week | Project Goal | Personal | Tirgul / Lab | Lecture |
 |------|--------------|----------|--------------|---------|
 | 1    | MS1:Product Idea/ Presentation
-|      |         | 0: Course Registration | Development Environment | Introduction
+|      |         | 0: Course Registration | Git & Wiki Basics | Introduction
 |      |         | 1: Web App. Skeleton   | WebApp. Boilerplate - mean.js  | Logistics
-|      |         |                        | Git & Wiki Basics       | Project Demo | 
+|      |         |                        |        | Project Demo | 
 | 2    | MS2:Initiation/Team
 |      |         | 2: Basic Angular       |  Angular 1              | Teams
 |      |         |                        |                         | SW Processes
