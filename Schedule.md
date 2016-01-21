@@ -24,7 +24,7 @@
 |      |         |                        |                         | | 
 | 6    | MS6: Iteration 1
 |      |         | 4: Git2                | Advanced MEAN           | Configuration Management
-|      |         |                        |                         | Reviews
+|      |         |                        | (i18n, ..)              | Reviews
 |      |         |                        |                         | | 
 | 7    | 
 |      |         | 5: TDD                 | Reviews                 | Testing 1
